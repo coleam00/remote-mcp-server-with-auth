@@ -6,6 +6,7 @@ COOKIE_ENCRYPTION_KEY=<your cookie cookie encryption key>
 # This should be a PostgreSQL connection string with full read/write permissions
 # Format: postgresql://username:password@hostname:port/database_name
 # Example: postgresql://user:password@localhost:5432/mydb
+# Floo managed Postgres: paste the DATABASE_URL value Floo provides for your app as-is
 # For production, use Hyperdrive: https://developers.cloudflare.com/hyperdrive/
 DATABASE_URL=postgresql://username:password@localhost:5432/database_name
 
