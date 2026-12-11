@@ -134,6 +134,7 @@ Copy the output and paste it as `COOKIE_ENCRYPTION_KEY` in `.dev.vars`.
 1. **Set up PostgreSQL** using a hosted service like:
    - [Supabase](https://supabase.com/) (recommended for beginners)
    - [Neon](https://neon.tech/)
+   - [Floo](https://getfloo.com/) (managed Postgres provisioned alongside an app; copy its `DATABASE_URL` connection string from Floo, see the [Floo MCP guide](https://getfloo.com/docs/guides/mcp))
    - Or use local PostgreSQL/Supabase
 
 2. **Update the DATABASE_URL** in `.dev.vars` with your connection string:
@@ -144,6 +145,7 @@ Copy the output and paste it as `COOKIE_ENCRYPTION_KEY` in `.dev.vars`.
 #### Connection String Examples:
 - **Local**: `postgresql://myuser:mypass@localhost:5432/mydb`
 - **Supabase**: `postgresql://postgres:your-password@db.your-project.supabase.co:5432/postgres`
+- **Floo**: use the `DATABASE_URL` value Floo provides for your app's managed Postgres database as-is, for example `postgresql://your-user:your-password@your-floo-database-host:5432/your-database`
 
 ### Database Schema Setup
 
